@@ -1,12 +1,11 @@
-# Price check 2026-12-04
+# Price check 2026-12-05
 
-24 products checked, compared with 2026-12-03: 6 changes, 0 price drops.
+24 products checked, compared with 2026-12-04: 5 changes, 3 price drops.
 
 | Product | Change | Before (EGP) | Now (EGP) | % |
 |---|---|---:|---:|---:|
-| Wireless charging pad | Back in stock |  |  |  |
-| Fitness band | Price rise | 1,085 | 1,140 | +5.1% |
-| GPS tracker tag | Price rise | 720 | 775 | +7.6% |
-| USB microphone | Price rise | 1,670 | 1,800 | +7.8% |
-| Wireless charging pad | Price rise | 510 | 570 | +11.8% |
-| 65W USB-C charger | Price rise | 775 | 900 | +16.1% |
+| Wireless charging pad | Price drop **deal** | 570 | 485 | -14.9% |
+| USB microphone | Price drop | 1,800 | 1,705 | -5.3% |
+| Over-ear headphones | Price drop | 2,155 | 2,145 | -0.5% |
+| Bluetooth speaker Max | Price rise | 2,515 | 2,840 | +12.9% |
+| Smart watch Kids | Price rise | 1,645 | 1,975 | +20.1% |
