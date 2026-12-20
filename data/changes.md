@@ -1,9 +1,9 @@
-# Price check 2026-12-19
+# Price check 2026-12-20
 
-24 products checked, compared with 2026-12-18: 3 changes, 3 price drops.
+24 products checked, compared with 2026-12-19: 3 changes, 0 price drops.
 
 | Product | Change | Before (EGP) | Now (EGP) | % |
 |---|---|---:|---:|---:|
-| Sports armband | Price drop **deal** | 310 | 245 | -21.0% |
-| Bluetooth speaker Max | Price drop | 2,645 | 2,560 | -3.2% |
-| Watch charger dock | Price drop | 315 | 310 | -1.6% |
+| Sports armband | Price rise | 245 | 250 | +2.0% |
+| Soundbar 2.1 | Price rise | 4,485 | 5,770 | +28.7% |
+| Soundbar 2.1 | Out of stock |  |  |  |
