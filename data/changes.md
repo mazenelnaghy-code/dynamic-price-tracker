@@ -1,8 +1,9 @@
-# Price check 2026-12-21
+# Price check 2026-12-22
 
-24 products checked, compared with 2026-12-20: 2 changes, 0 price drops.
+24 products checked, compared with 2026-12-21: 3 changes, 2 price drops.
 
 | Product | Change | Before (EGP) | Now (EGP) | % |
 |---|---|---:|---:|---:|
-| 65W USB-C charger | Price rise | 900 | 920 | +2.2% |
-| Bluetooth speaker Mini | Price rise | 920 | 965 | +4.9% |
+| Wireless charging pad | Price drop **deal** | 595 | 490 | -17.6% |
+| Bluetooth speaker Max | Price drop | 2,560 | 2,320 | -9.4% |
+| USB microphone | Price rise | 1,705 | 1,780 | +4.4% |
