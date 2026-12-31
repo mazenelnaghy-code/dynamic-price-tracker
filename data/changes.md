@@ -1,7 +1,9 @@
-# Price check 2026-12-30
+# Price check 2026-12-31
 
-24 products checked, compared with 2026-12-29: 1 changes, 0 price drops.
+24 products checked, compared with 2026-12-30: 3 changes, 1 price drops.
 
 | Product | Change | Before (EGP) | Now (EGP) | % |
 |---|---|---:|---:|---:|
-| Soundbar 2.1 | Price rise | 5,090 | 5,815 | +14.2% |
+| Fitness band | Price drop | 1,140 | 1,090 | -4.4% |
+| Power bank 20,000 mAh | Price rise | 955 | 965 | +1.0% |
+| Power bank 10,000 mAh | Price rise | 575 | 630 | +9.6% |
