@@ -1,11 +1,10 @@
-# Price check 2027-01-01
+# Price check 2027-01-02
 
-24 products checked, compared with 2026-12-31: 5 changes, 1 price drops.
+24 products checked, compared with 2027-01-01: 4 changes, 4 price drops.
 
 | Product | Change | Before (EGP) | Now (EGP) | % |
 |---|---|---:|---:|---:|
-| Solar power bank | Price drop **deal** | 1,385 | 1,190 | -14.1% |
-| USB-C cable 2 m | Price rise | 150 | 160 | +6.7% |
-| Over-ear headphones | Price rise | 2,155 | 2,300 | +6.7% |
-| Watch strap, silicone | Price rise | 225 | 255 | +13.3% |
-| Over-ear headphones | Out of stock |  |  |  |
+| Smart ring | Price drop **deal** | 4,365 | 3,530 | -19.1% |
+| Car charger dual USB | Price drop **deal** | 325 | 270 | -16.9% |
+| Power bank 20,000 mAh | Price drop | 965 | 890 | -7.8% |
+| 3-in-1 charging stand | Price drop | 1,285 | 1,210 | -5.8% |
